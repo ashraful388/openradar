@@ -1,5 +1,5 @@
 {
-  "snapshot_at": "2026-12-31T07:21:23Z",
+  "snapshot_at": "2026-12-31T15:44:24Z",
   "schema_version": 1,
   "providers": [
     {
@@ -46,7 +46,7 @@
       "probe_status": "ok",
       "status": "active",
       "first_seen": "2026-09-03T05:11:06Z",
-      "last_verified": "2026-12-31T07:21:23Z"
+      "last_verified": "2026-12-31T15:44:24Z"
     },
     {
       "id": "p_groq",
@@ -117,7 +117,7 @@
       "catch": "",
       "free_model_count": 0,
       "pricing_status": "{\"free\": 0, \"paid_with_price\": 3, \"paid_no_price\": 1, \"total\": 4}",
-      "probe_status": "needs_key",
+      "probe_status": "error",
       "status": "active",
       "first_seen": "2026-09-03T05:11:06Z",
       "last_verified": "2026-09-21T06:43:58Z"
@@ -212,7 +212,7 @@
       "notes": "",
       "catch": "",
       "free_model_count": 0,
-      "pricing_status": "{\"free\": 0, \"paid_with_price\": 94, \"paid_no_price\": 1, \"total\": 95}",
+      "pricing_status": "{\"free\": 0, \"paid_with_price\": 95, \"paid_no_price\": 1, \"total\": 96}",
       "probe_status": "needs_key",
       "status": "active",
       "first_seen": "2026-09-03T05:11:06Z",
@@ -239,7 +239,7 @@
       "probe_status": "ok",
       "status": "active",
       "first_seen": "2026-09-03T05:11:06Z",
-      "last_verified": "2026-12-31T07:21:24Z"
+      "last_verified": "2026-12-31T15:44:25Z"
     },
     {
       "id": "p_sambanova",
@@ -262,7 +262,7 @@
       "probe_status": "ok",
       "status": "active",
       "first_seen": "2026-09-03T05:11:06Z",
-      "last_verified": "2026-12-31T07:21:24Z"
+      "last_verified": "2026-12-31T15:44:26Z"
     },
     {
       "id": "p_nvidia",
@@ -288,7 +288,7 @@
       "probe_status": "ok",
       "status": "active",
       "first_seen": "2026-09-03T05:11:06Z",
-      "last_verified": "2026-12-31T07:21:24Z"
+      "last_verified": "2026-12-31T15:44:26Z"
     },
     {
       "id": "p_cloudflare",
@@ -364,7 +364,7 @@
       "probe_status": "ok",
       "status": "active",
       "first_seen": "2026-09-03T05:11:06Z",
-      "last_verified": "2026-12-31T07:21:24Z"
+      "last_verified": "2026-12-31T15:44:26Z"
     },
     {
       "id": "p_openrouter",
@@ -383,11 +383,11 @@
       "notes": "",
       "catch": "",
       "free_model_count": 37,
-      "pricing_status": "{\"free\": 37, \"paid_with_price\": 0, \"paid_no_price\": 642, \"total\": 679}",
+      "pricing_status": "{\"free\": 37, \"paid_with_price\": 0, \"paid_no_price\": 643, \"total\": 680}",
       "probe_status": "ok",
       "status": "active",
       "first_seen": "2026-09-03T05:11:06Z",
-      "last_verified": "2026-12-31T07:21:24Z"
+      "last_verified": "2026-12-31T15:44:26Z"
     },
     {
       "id": "p_qwen",
@@ -571,7 +571,7 @@
       "probe_status": "ok",
       "status": "active",
       "first_seen": "2026-09-03T05:11:06Z",
-      "last_verified": "2026-12-31T07:21:28Z"
+      "last_verified": "2026-12-31T15:44:30Z"
     },
     {
       "id": "p_nscale",
@@ -614,10 +614,10 @@
       "catch": "",
       "free_model_count": 7,
       "pricing_status": "{\"free\": 7, \"paid_with_price\": 0, \"paid_no_price\": 9, \"total\": 16}",
-      "probe_status": "error",
+      "probe_status": "ok",
       "status": "active",
       "first_seen": "2026-09-03T05:11:06Z",
-      "last_verified": "2026-12-30T11:48:59Z"
+      "last_verified": "2026-12-31T15:44:31Z"
     },
     {
       "id": "p_glhf",
@@ -709,7 +709,7 @@
       "probe_status": "ok",
       "status": "active",
       "first_seen": "2026-09-03T05:12:20Z",
-      "last_verified": "2026-12-31T07:21:39Z"
+      "last_verified": "2026-12-31T15:44:33Z"
     },
     {
       "id": "p_api_2",
@@ -732,7 +732,7 @@
       "probe_status": "ok",
       "status": "active",
       "first_seen": "2026-09-03T05:12:21Z",
-      "last_verified": "2026-12-31T07:21:40Z"
+      "last_verified": "2026-12-31T15:44:33Z"
     },
     {
       "id": "p_helixmind",
@@ -755,7 +755,7 @@
       "probe_status": "ok",
       "status": "active",
       "first_seen": "2026-09-03T05:12:23Z",
-      "last_verified": "2026-12-31T07:21:41Z"
+      "last_verified": "2026-12-31T15:44:35Z"
     },
     {
       "id": "p_api_3",
@@ -778,7 +778,7 @@
       "probe_status": "ok",
       "status": "active",
       "first_seen": "2026-09-03T05:12:31Z",
-      "last_verified": "2026-12-31T07:21:42Z"
+      "last_verified": "2026-12-31T15:44:35Z"
     },
     {
       "id": "p_api_4",
@@ -801,7 +801,7 @@
       "probe_status": "ok",
       "status": "active",
       "first_seen": "2026-09-03T05:12:33Z",
-      "last_verified": "2026-12-31T07:21:44Z"
+      "last_verified": "2026-12-31T15:44:36Z"
     },
     {
       "id": "p_hcap",
@@ -847,7 +847,7 @@
       "probe_status": "ok",
       "status": "active",
       "first_seen": "2026-09-08T11:46:56Z",
-      "last_verified": "2026-12-31T07:21:44Z"
+      "last_verified": "2026-12-31T15:44:37Z"
     },
     {
       "id": "p_experiential",
@@ -912,7 +912,7 @@
       "notes": "https://www.tokenrouter.com/models lists the catalog; api.tokenrouter.com answers 401 without a key.",
       "catch": "",
       "free_model_count": 0,
-      "pricing_status": "{\"free\": 0, \"paid_with_price\": 1, \"paid_no_price\": 255, \"total\": 256}",
+      "pricing_status": "{\"free\": 0, \"paid_with_price\": 1, \"paid_no_price\": 259, \"total\": 260}",
       "probe_status": "needs_key",
       "status": "active",
       "first_seen": "2026-09-08T16:41:19Z",
@@ -1008,7 +1008,7 @@
       "probe_status": "ok",
       "status": "active",
       "first_seen": "2026-09-30T19:16:28Z",
-      "last_verified": "2026-12-31T07:21:47Z"
+      "last_verified": "2026-12-31T15:44:43Z"
     },
     {
       "id": "p_api_6",
@@ -1031,7 +1031,7 @@
       "probe_status": "ok",
       "status": "active",
       "first_seen": "2026-10-04T14:25:20Z",
-      "last_verified": "2026-12-31T07:21:48Z"
+      "last_verified": "2026-12-31T15:44:43Z"
     },
     {
       "id": "p_onomeo",
@@ -1123,7 +1123,7 @@
       "probe_status": "ok",
       "status": "active",
       "first_seen": "2026-10-20T19:12:50Z",
-      "last_verified": "2026-12-31T07:21:48Z"
+      "last_verified": "2026-12-31T15:44:45Z"
     },
     {
       "id": "p_bazaarlink",
@@ -1146,7 +1146,7 @@
       "probe_status": "ok",
       "status": "active",
       "first_seen": "2026-10-21T06:00:36Z",
-      "last_verified": "2026-12-31T07:21:49Z"
+      "last_verified": "2026-12-31T15:44:46Z"
     },
     {
       "id": "p_inference_2",
@@ -1169,7 +1169,7 @@
       "probe_status": "ok",
       "status": "active",
       "first_seen": "2026-10-21T06:00:39Z",
-      "last_verified": "2026-12-31T07:21:50Z"
+      "last_verified": "2026-12-31T15:44:46Z"
     },
     {
       "id": "p_inference_3",
@@ -1215,7 +1215,7 @@
       "probe_status": "ok",
       "status": "active",
       "first_seen": "2026-11-04T17:59:25Z",
-      "last_verified": "2026-12-31T07:21:50Z"
+      "last_verified": "2026-12-31T15:44:46Z"
     },
     {
       "id": "p_zro",
@@ -1261,7 +1261,7 @@
       "probe_status": "ok",
       "status": "active",
       "first_seen": "2026-11-04T17:59:34Z",
-      "last_verified": "2026-12-31T07:21:50Z"
+      "last_verified": "2026-12-31T15:44:47Z"
     },
     {
       "id": "p_moark",
@@ -1280,11 +1280,11 @@
       "notes": "First seen in nejib1/Free-LLM. Verify free tier before relying on it.",
       "catch": "Auto-added; review before building on it.",
       "free_model_count": 0,
-      "pricing_status": "{\"free\": 0, \"paid_with_price\": 0, \"paid_no_price\": 238, \"total\": 238}",
+      "pricing_status": "{\"free\": 0, \"paid_with_price\": 0, \"paid_no_price\": 239, \"total\": 239}",
       "probe_status": "ok",
       "status": "active",
       "first_seen": "2026-11-04T17:59:37Z",
-      "last_verified": "2026-12-31T07:21:52Z"
+      "last_verified": "2026-12-31T15:44:50Z"
     },
     {
       "id": "p_llmtr",
@@ -1304,10 +1304,10 @@
       "catch": "Auto-added; review before building on it.",
       "free_model_count": 0,
       "pricing_status": "{\"free\": 0, \"paid_with_price\": 23, \"paid_no_price\": 499, \"total\": 522}",
-      "probe_status": "error",
+      "probe_status": "ok",
       "status": "active",
       "first_seen": "2026-11-04T17:59:39Z",
-      "last_verified": "2026-12-31T01:00:31Z"
+      "last_verified": "2026-12-31T15:44:51Z"
     },
     {
       "id": "p_aiapi_pro",
@@ -1330,7 +1330,7 @@
       "probe_status": "ok",
       "status": "active",
       "first_seen": "2026-11-04T17:59:47Z",
-      "last_verified": "2026-12-31T07:22:03Z"
+      "last_verified": "2026-12-31T15:44:51Z"
     },
     {
       "id": "p_moonmath",
@@ -1376,7 +1376,7 @@
       "probe_status": "ok",
       "status": "active",
       "first_seen": "2026-11-04T18:00:16Z",
-      "last_verified": "2026-12-31T07:22:04Z"
+      "last_verified": "2026-12-31T15:44:52Z"
     },
     {
       "id": "p_freemodel",
@@ -1399,7 +1399,7 @@
       "probe_status": "ok",
       "status": "active",
       "first_seen": "2026-11-21T08:46:10Z",
-      "last_verified": "2026-12-31T07:22:05Z"
+      "last_verified": "2026-12-31T15:44:53Z"
     },
     {
       "id": "p_inferaft",
@@ -1441,11 +1441,11 @@
       "notes": "First seen in nejib1/Free-LLM. Verify free tier before relying on it.",
       "catch": "Auto-added; review before building on it.",
       "free_model_count": 1,
-      "pricing_status": "{\"free\": 1, \"paid_with_price\": 1, \"paid_no_price\": 2, \"total\": 4}",
+      "pricing_status": "{\"free\": 1, \"paid_with_price\": 1, \"paid_no_price\": 3, \"total\": 5}",
       "probe_status": "ok",
       "status": "active",
       "first_seen": "2026-11-21T08:46:23Z",
-      "last_verified": "2026-12-31T07:22:05Z"
+      "last_verified": "2026-12-31T15:44:54Z"
     },
     {
       "id": "p_synap402",
@@ -1468,7 +1468,7 @@
       "probe_status": "ok",
       "status": "active",
       "first_seen": "2026-11-21T08:46:24Z",
-      "last_verified": "2026-12-31T07:22:06Z"
+      "last_verified": "2026-12-31T15:44:54Z"
     },
     {
       "id": "p_hiapi",
@@ -1514,7 +1514,7 @@
       "probe_status": "ok",
       "status": "active",
       "first_seen": "2026-11-26T12:21:27Z",
-      "last_verified": "2026-12-31T07:22:07Z"
+      "last_verified": "2026-12-31T15:44:56Z"
     },
     {
       "id": "p_www",
@@ -1537,7 +1537,7 @@
       "probe_status": "ok",
       "status": "active",
       "first_seen": "2026-11-29T20:27:42Z",
-      "last_verified": "2026-12-31T07:22:07Z"
+      "last_verified": "2026-12-31T15:44:56Z"
     },
     {
       "id": "p_orcarouter",
@@ -1560,7 +1560,7 @@
       "probe_status": "ok",
       "status": "active",
       "first_seen": "2026-11-29T20:28:09Z",
-      "last_verified": "2026-12-31T07:22:08Z"
+      "last_verified": "2026-12-31T15:44:57Z"
     },
     {
       "id": "p_hanzo",
@@ -1579,11 +1579,11 @@
       "notes": "First seen in nejib1/Free-LLM. Verify free tier before relying on it.",
       "catch": "Auto-added; review before building on it.",
       "free_model_count": 0,
-      "pricing_status": "{\"free\": 0, \"paid_with_price\": 0, \"paid_no_price\": 672, \"total\": 672}",
+      "pricing_status": "{\"free\": 0, \"paid_with_price\": 0, \"paid_no_price\": 673, \"total\": 673}",
       "probe_status": "ok",
       "status": "active",
       "first_seen": "2026-12-01T04:40:18Z",
-      "last_verified": "2026-12-31T07:22:08Z"
+      "last_verified": "2026-12-31T15:44:58Z"
     },
     {
       "id": "p_uncensoredlabs",
@@ -1606,7 +1606,7 @@
       "probe_status": "ok",
       "status": "active",
       "first_seen": "2026-12-04T11:03:03Z",
-      "last_verified": "2026-12-31T07:22:09Z"
+      "last_verified": "2026-12-31T15:44:58Z"
     },
     {
       "id": "p_kado",
@@ -1629,7 +1629,7 @@
       "probe_status": "ok",
       "status": "active",
       "first_seen": "2026-12-04T11:03:10Z",
-      "last_verified": "2026-12-31T07:22:09Z"
+      "last_verified": "2026-12-31T15:44:59Z"
     },
     {
       "id": "p_inpherio",
@@ -1652,7 +1652,7 @@
       "probe_status": "ok",
       "status": "active",
       "first_seen": "2026-12-06T09:29:13Z",
-      "last_verified": "2026-12-31T07:22:09Z"
+      "last_verified": "2026-12-31T15:44:59Z"
     },
     {
       "id": "p_aethercomputee",
@@ -1675,7 +1675,7 @@
       "probe_status": "ok",
       "status": "active",
       "first_seen": "2026-12-07T08:57:56Z",
-      "last_verified": "2026-12-31T07:22:10Z"
+      "last_verified": "2026-12-31T15:45:00Z"
     },
     {
       "id": "p_api_8",
@@ -1721,7 +1721,7 @@
       "probe_status": "ok",
       "status": "active",
       "first_seen": "2026-12-09T06:09:44Z",
-      "last_verified": "2026-12-31T07:22:11Z"
+      "last_verified": "2026-12-31T15:45:01Z"
     },
     {
       "id": "p_gateway",
@@ -1767,7 +1767,7 @@
       "probe_status": "ok",
       "status": "active",
       "first_seen": "2026-12-19T08:35:49Z",
-      "last_verified": "2026-12-31T07:22:11Z"
+      "last_verified": "2026-12-31T15:45:02Z"
     },
     {
       "id": "p_maas",
@@ -1859,7 +1859,7 @@
       "probe_status": "ok",
       "status": "active",
       "first_seen": "2026-12-26T09:05:20Z",
-      "last_verified": "2026-12-31T07:22:13Z"
+      "last_verified": "2026-12-31T15:45:04Z"
     },
     {
       "id": "p_api_9",
@@ -1882,7 +1882,7 @@
       "probe_status": "ok",
       "status": "active",
       "first_seen": "2026-12-26T09:05:21Z",
-      "last_verified": "2026-12-31T07:22:14Z"
+      "last_verified": "2026-12-31T15:45:04Z"
     },
     {
       "id": "p_arka",
@@ -1928,7 +1928,7 @@
       "probe_status": "ok",
       "status": "active",
       "first_seen": "2026-12-27T06:35:17Z",
-      "last_verified": "2026-12-31T07:22:14Z"
+      "last_verified": "2026-12-31T15:45:06Z"
     },
     {
       "id": "p_www_2",
@@ -1951,7 +1951,7 @@
       "probe_status": "ok",
       "status": "active",
       "first_seen": "2026-12-27T13:59:39Z",
-      "last_verified": "2026-12-31T07:22:15Z"
+      "last_verified": "2026-12-31T15:45:07Z"
     },
     {
       "id": "p_getheli",
@@ -1997,7 +1997,7 @@
       "probe_status": "ok",
       "status": "active",
       "first_seen": "2026-12-27T14:00:12Z",
-      "last_verified": "2026-12-31T07:22:26Z"
+      "last_verified": "2026-12-31T15:45:09Z"
     },
     {
       "id": "p_antirefusal",
@@ -2016,11 +2016,11 @@
       "notes": "First seen in nejib1/Free-LLM. Verify free tier before relying on it.",
       "catch": "Auto-added; review before building on it.",
       "free_model_count": 0,
-      "pricing_status": "{\"free\": 0, \"paid_with_price\": 0, \"paid_no_price\": 0, \"total\": 0}",
-      "probe_status": "",
+      "pricing_status": "{\"free\": 0, \"paid_with_price\": 0, \"paid_no_price\": 7, \"total\": 7}",
+      "probe_status": "ok",
       "status": "active",
       "first_seen": "2026-12-31T07:23:13Z",
-      "last_verified": "2026-12-31T07:23:13Z"
+      "last_verified": "2026-12-31T15:45:09Z"
     }
   ],
   "models": [
@@ -14432,7 +14432,7 @@
       "output_per_1m": null,
       "cache_read_per_1m": null,
       "cache_write_per_1m": null,
-      "last_verified": "2026-12-31T07:22:26Z"
+      "last_verified": "2026-12-31T15:45:09Z"
     },
     {
       "id": "m_openrouter_sakana_sakana-namazu",
@@ -16019,7 +16019,7 @@
       "output_per_1m": null,
       "cache_read_per_1m": null,
       "cache_write_per_1m": null,
-      "last_verified": "2026-12-31T07:22:26Z"
+      "last_verified": "2026-12-31T15:45:09Z"
     },
     {
       "id": "m_openrouter_qwen_qwen3_7-plus",
@@ -16479,7 +16479,7 @@
       "output_per_1m": null,
       "cache_read_per_1m": null,
       "cache_write_per_1m": null,
-      "last_verified": "2026-12-31T07:22:26Z"
+      "last_verified": "2026-12-31T15:45:09Z"
     },
     {
       "id": "m_openrouter_~anthropic_claude-haiku-latest",
@@ -17169,7 +17169,7 @@
       "output_per_1m": null,
       "cache_read_per_1m": null,
       "cache_write_per_1m": null,
-      "last_verified": "2026-12-31T07:22:26Z"
+      "last_verified": "2026-12-31T15:45:09Z"
     },
     {
       "id": "m_openrouter_google_gemma-4-31b-it",
@@ -17238,7 +17238,7 @@
       "output_per_1m": null,
       "cache_read_per_1m": null,
       "cache_write_per_1m": null,
-      "last_verified": "2026-12-31T07:22:26Z"
+      "last_verified": "2026-12-31T15:45:09Z"
     },
     {
       "id": "m_openrouter_qwen_qwen3_6-plus",
@@ -17376,7 +17376,7 @@
       "output_per_1m": null,
       "cache_read_per_1m": null,
       "cache_write_per_1m": null,
-      "last_verified": "2026-12-31T07:22:26Z"
+      "last_verified": "2026-12-31T15:45:09Z"
     },
     {
       "id": "m_openrouter_google_lyria-3-clip-preview",
@@ -17399,7 +17399,7 @@
       "output_per_1m": null,
       "cache_read_per_1m": null,
       "cache_write_per_1m": null,
-      "last_verified": "2026-12-31T07:22:26Z"
+      "last_verified": "2026-12-31T15:45:09Z"
     },
     {
       "id": "m_openrouter_kwaipilot_kat-coder-pro-v2",
@@ -18388,7 +18388,7 @@
       "output_per_1m": null,
       "cache_read_per_1m": null,
       "cache_write_per_1m": null,
-      "last_verified": "2026-12-31T07:22:26Z"
+      "last_verified": "2026-12-31T15:45:09Z"
     },
     {
       "id": "m_openrouter_stepfun_step-3_5-flash",
@@ -51769,9 +51769,9 @@
       "free_limit": "Groq Free Plan Limits (RPM: 10, RPD: 100, TPM: -, TPD: -, ASH: 1.8K, ASD: 7.2K)",
       "free_verified_at": null,
       "free_evidence_source": "docs",
-      "free_evidence_timestamp": "2026-12-31T07:22:31Z",
+      "free_evidence_timestamp": "2026-12-31T15:45:14Z",
       "catalog_source_url": "https://console.groq.com/docs/rate-limits",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:14Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -51792,9 +51792,9 @@
       "free_limit": "Groq Free Plan Limits (RPM: 10, RPD: 100, TPM: -, TPD: -, ASH: 1.8K, ASD: 7.2K)",
       "free_verified_at": null,
       "free_evidence_source": "docs",
-      "free_evidence_timestamp": "2026-12-31T07:22:31Z",
+      "free_evidence_timestamp": "2026-12-31T15:45:14Z",
       "catalog_source_url": "https://console.groq.com/docs/rate-limits",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:14Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -51886,7 +51886,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://console.groq.com/docs/rate-limits",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:14Z",
       "input_per_1m": 0.8,
       "output_per_1m": 4.0,
       "cache_read_per_1m": null,
@@ -51978,7 +51978,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://console.groq.com/docs/rate-limits",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:14Z",
       "input_per_1m": 0.04,
       "output_per_1m": 0.04,
       "cache_read_per_1m": null,
@@ -52001,7 +52001,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://console.groq.com/docs/rate-limits",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:14Z",
       "input_per_1m": 0.03,
       "output_per_1m": 0.03,
       "cache_read_per_1m": null,
@@ -52024,7 +52024,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://console.groq.com/docs/rate-limits",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:14Z",
       "input_per_1m": 0.075,
       "output_per_1m": 0.3,
       "cache_read_per_1m": null,
@@ -52047,7 +52047,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://console.groq.com/docs/rate-limits",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:14Z",
       "input_per_1m": 0.075,
       "output_per_1m": 0.3,
       "cache_read_per_1m": null,
@@ -52070,7 +52070,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://console.groq.com/docs/rate-limits",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:14Z",
       "input_per_1m": 0.15,
       "output_per_1m": 0.6,
       "cache_read_per_1m": null,
@@ -52091,9 +52091,9 @@
       "free_limit": "Groq Free Plan Limits (RPM: 10, RPD: 100, TPM: 1.2K, TPD: 3.6K, ASH: -, ASD: -)",
       "free_verified_at": null,
       "free_evidence_source": "docs",
-      "free_evidence_timestamp": "2026-12-31T07:22:31Z",
+      "free_evidence_timestamp": "2026-12-31T15:45:14Z",
       "catalog_source_url": "https://console.groq.com/docs/rate-limits",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:14Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -52114,9 +52114,9 @@
       "free_limit": "Groq Free Plan Limits (RPM: 10, RPD: 100, TPM: 1.2K, TPD: 3.6K, ASH: -, ASD: -)",
       "free_verified_at": null,
       "free_evidence_source": "docs",
-      "free_evidence_timestamp": "2026-12-31T07:22:31Z",
+      "free_evidence_timestamp": "2026-12-31T15:45:14Z",
       "catalog_source_url": "https://console.groq.com/docs/rate-limits",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:14Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -80031,7 +80031,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -80054,7 +80054,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -80077,7 +80077,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -80100,7 +80100,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -80123,7 +80123,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -80169,7 +80169,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -80192,7 +80192,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -80215,7 +80215,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -80238,7 +80238,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -80261,7 +80261,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -80284,7 +80284,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -80307,7 +80307,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -80330,7 +80330,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -80353,7 +80353,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -80376,7 +80376,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -80399,7 +80399,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -80422,7 +80422,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -80445,7 +80445,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -80468,7 +80468,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -80491,7 +80491,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -80537,7 +80537,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -80560,7 +80560,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -80583,7 +80583,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -80606,7 +80606,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -80629,7 +80629,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -80652,7 +80652,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -80675,7 +80675,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -80698,7 +80698,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -80721,7 +80721,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -80744,7 +80744,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -80767,7 +80767,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -80790,7 +80790,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -80813,7 +80813,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -80836,7 +80836,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -80859,7 +80859,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -80882,7 +80882,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -80905,7 +80905,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -80928,7 +80928,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -80951,7 +80951,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -80974,7 +80974,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -80997,7 +80997,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -81043,7 +81043,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -81066,7 +81066,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -81089,7 +81089,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -81112,7 +81112,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -81158,7 +81158,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -81181,7 +81181,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -81204,7 +81204,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -81227,7 +81227,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -81250,7 +81250,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -81273,7 +81273,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -81296,7 +81296,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -81319,7 +81319,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -81342,7 +81342,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -81365,7 +81365,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -81388,7 +81388,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -81434,7 +81434,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -81480,7 +81480,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -81503,7 +81503,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -81526,7 +81526,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -81549,7 +81549,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -81572,7 +81572,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -81595,7 +81595,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -81618,7 +81618,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -81641,7 +81641,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -81664,7 +81664,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -81687,7 +81687,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -81710,7 +81710,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -81733,7 +81733,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -81802,7 +81802,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -81871,7 +81871,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -81894,7 +81894,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -81917,7 +81917,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -81940,7 +81940,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -81963,7 +81963,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -81986,7 +81986,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -82009,7 +82009,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -82032,7 +82032,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -82055,7 +82055,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -82078,7 +82078,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -82101,7 +82101,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -82124,7 +82124,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -82193,7 +82193,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -82216,7 +82216,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -82239,7 +82239,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -82262,7 +82262,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -82285,7 +82285,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -82308,7 +82308,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -82331,7 +82331,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -82354,7 +82354,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -82377,7 +82377,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -82400,7 +82400,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -82423,7 +82423,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -82469,7 +82469,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -82515,7 +82515,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -82538,7 +82538,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -82561,7 +82561,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -82584,7 +82584,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -82607,7 +82607,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -82630,7 +82630,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -82653,7 +82653,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -82676,7 +82676,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -82699,7 +82699,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -82722,7 +82722,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -82768,7 +82768,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -82791,7 +82791,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -82814,7 +82814,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -82837,7 +82837,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -82883,7 +82883,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -82906,7 +82906,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -82929,7 +82929,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -82952,7 +82952,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -82975,7 +82975,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -82998,7 +82998,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -83021,7 +83021,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -83481,7 +83481,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -84036,7 +84036,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -84059,7 +84059,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -84082,7 +84082,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -84105,7 +84105,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -84592,7 +84592,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -84615,7 +84615,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -84638,7 +84638,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -86651,7 +86651,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -86674,7 +86674,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -86950,7 +86950,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -87479,7 +87479,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -103592,7 +103592,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -103615,7 +103615,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -106257,7 +106257,7 @@
       "output_per_1m": null,
       "cache_read_per_1m": null,
       "cache_write_per_1m": null,
-      "last_verified": "2026-12-31T07:22:26Z"
+      "last_verified": "2026-12-31T15:45:09Z"
     },
     {
       "id": "m_openrouter_meta_muse-spark-open",
@@ -106492,7 +106492,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -106515,7 +106515,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -107588,7 +107588,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -107611,7 +107611,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -138630,7 +138630,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -146502,7 +146502,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -180795,7 +180795,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -181605,7 +181605,7 @@
       "output_per_1m": null,
       "cache_read_per_1m": null,
       "cache_write_per_1m": null,
-      "last_verified": "2026-12-31T07:22:26Z"
+      "last_verified": "2026-12-31T15:45:09Z"
     },
     {
       "id": "m_deepinfra_lightricks_ltx-2_5-pro",
@@ -201265,7 +201265,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -203762,7 +203762,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -204553,7 +204553,7 @@
       "output_per_1m": null,
       "cache_read_per_1m": null,
       "cache_write_per_1m": null,
-      "last_verified": "2026-12-31T07:22:26Z"
+      "last_verified": "2026-12-31T15:45:09Z"
     },
     {
       "id": "m_google_gemini-4-hydrogen",
@@ -208013,7 +208013,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -208036,7 +208036,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -210447,7 +210447,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -212204,7 +212204,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -212227,7 +212227,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -212704,7 +212704,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -212727,7 +212727,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -212750,7 +212750,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -222669,7 +222669,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -222692,7 +222692,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -222715,7 +222715,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -222738,7 +222738,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -224915,7 +224915,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -235771,7 +235771,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -235794,7 +235794,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -236400,7 +236400,7 @@
       "output_per_1m": null,
       "cache_read_per_1m": null,
       "cache_write_per_1m": null,
-      "last_verified": "2026-12-31T07:22:26Z"
+      "last_verified": "2026-12-31T15:45:09Z"
     },
     {
       "id": "m_api_2_scaledown_toolcall_free",
@@ -251676,7 +251676,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -251699,7 +251699,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -251722,7 +251722,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -251745,7 +251745,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -251768,7 +251768,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -251791,7 +251791,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -251814,7 +251814,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -251837,7 +251837,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -251860,7 +251860,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -251883,7 +251883,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -251929,7 +251929,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -251952,7 +251952,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -252003,7 +252003,7 @@
       "output_per_1m": null,
       "cache_read_per_1m": null,
       "cache_write_per_1m": null,
-      "last_verified": "2026-12-31T07:22:26Z"
+      "last_verified": "2026-12-31T15:45:09Z"
     },
     {
       "id": "m_openrouter_recursive_flint-v1_1_free",
@@ -252026,7 +252026,7 @@
       "output_per_1m": null,
       "cache_read_per_1m": null,
       "cache_write_per_1m": null,
-      "last_verified": "2026-12-31T07:22:26Z"
+      "last_verified": "2026-12-31T15:45:09Z"
     },
     {
       "id": "m_openrouter_~deepseek_deepseek-flash-latest_tee",
@@ -252688,7 +252688,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -266555,7 +266555,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -267395,7 +267395,7 @@
       "output_per_1m": null,
       "cache_read_per_1m": null,
       "cache_write_per_1m": null,
-      "last_verified": "2026-12-31T07:22:26Z"
+      "last_verified": "2026-12-31T15:45:09Z"
     },
     {
       "id": "m_openrouter_z-ai_glm-5_3_free",
@@ -267418,7 +267418,7 @@
       "output_per_1m": null,
       "cache_read_per_1m": null,
       "cache_write_per_1m": null,
-      "last_verified": "2026-12-31T07:22:26Z"
+      "last_verified": "2026-12-31T15:45:09Z"
     },
     {
       "id": "m_bazaarlink_deepseek-v4_1-flash-1214",
@@ -267781,7 +267781,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -268807,7 +268807,7 @@
       "output_per_1m": null,
       "cache_read_per_1m": null,
       "cache_write_per_1m": null,
-      "last_verified": "2026-12-31T07:22:26Z"
+      "last_verified": "2026-12-31T15:45:09Z"
     },
     {
       "id": "m_openrouter_juice_juice-1",
@@ -269289,7 +269289,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -269335,7 +269335,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -272964,7 +272964,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -273736,7 +273736,7 @@
       "output_per_1m": null,
       "cache_read_per_1m": null,
       "cache_write_per_1m": null,
-      "last_verified": "2026-12-31T07:22:26Z"
+      "last_verified": "2026-12-31T15:45:09Z"
     },
     {
       "id": "m_router_foxglove",
@@ -276659,7 +276659,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -276682,7 +276682,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -276705,7 +276705,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -276728,7 +276728,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -276751,7 +276751,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -276774,7 +276774,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -276797,7 +276797,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -276820,7 +276820,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -276843,7 +276843,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -285604,7 +285604,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -285627,7 +285627,7 @@
       "free_evidence_source": null,
       "free_evidence_timestamp": null,
       "catalog_source_url": "https://www.tokenrouter.com/models",
-      "catalog_checked_at": "2026-12-31T07:22:31Z",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
       "input_per_1m": null,
       "output_per_1m": null,
       "cache_read_per_1m": null,
@@ -313601,6 +313601,374 @@
       "cache_read_per_1m": null,
       "cache_write_per_1m": null,
       "last_verified": "2026-12-31T07:22:10Z"
+    },
+    {
+      "id": "m_openrouter_z-ai_glm-5_4_tee",
+      "provider_id": "p_openrouter",
+      "model_id": "z-ai/glm-5.4:tee",
+      "display_name": "Z.ai: GLM 5.4 (TEE)",
+      "modality": [
+        "chat"
+      ],
+      "context_window": null,
+      "is_free": false,
+      "free_kind": "byok_required",
+      "free_limit": "",
+      "free_verified_at": null,
+      "free_evidence_source": null,
+      "free_evidence_timestamp": null,
+      "catalog_source_url": null,
+      "catalog_checked_at": null,
+      "input_per_1m": null,
+      "output_per_1m": null,
+      "cache_read_per_1m": null,
+      "cache_write_per_1m": null,
+      "last_verified": "2026-12-31T15:44:26Z"
+    },
+    {
+      "id": "m_moark_dt-ocr-1_0",
+      "provider_id": "p_moark",
+      "model_id": "dt-ocr-1.0",
+      "display_name": "dt-ocr-1.0",
+      "modality": [
+        "chat"
+      ],
+      "context_window": null,
+      "is_free": false,
+      "free_kind": "byok_required",
+      "free_limit": "",
+      "free_verified_at": null,
+      "free_evidence_source": null,
+      "free_evidence_timestamp": null,
+      "catalog_source_url": null,
+      "catalog_checked_at": null,
+      "input_per_1m": null,
+      "output_per_1m": null,
+      "cache_read_per_1m": null,
+      "cache_write_per_1m": null,
+      "last_verified": "2026-12-31T15:44:50Z"
+    },
+    {
+      "id": "m_cheapllm_deepseek-v4_1-flash-latest",
+      "provider_id": "p_cheapllm",
+      "model_id": "deepseek-v4.1-flash-latest",
+      "display_name": "deepseek-v4.1-flash-latest",
+      "modality": [
+        "chat"
+      ],
+      "context_window": null,
+      "is_free": false,
+      "free_kind": "byok_required",
+      "free_limit": "",
+      "free_verified_at": null,
+      "free_evidence_source": null,
+      "free_evidence_timestamp": null,
+      "catalog_source_url": null,
+      "catalog_checked_at": null,
+      "input_per_1m": null,
+      "output_per_1m": null,
+      "cache_read_per_1m": null,
+      "cache_write_per_1m": null,
+      "last_verified": "2026-12-31T15:44:54Z"
+    },
+    {
+      "id": "m_hanzo_z-ai_glm-5_4_tee",
+      "provider_id": "p_hanzo",
+      "model_id": "z-ai/glm-5.4:tee",
+      "display_name": "GLM 5.4 (TEE)",
+      "modality": [
+        "chat"
+      ],
+      "context_window": 262144,
+      "is_free": false,
+      "free_kind": "byok_required",
+      "free_limit": "",
+      "free_verified_at": null,
+      "free_evidence_source": null,
+      "free_evidence_timestamp": null,
+      "catalog_source_url": null,
+      "catalog_checked_at": null,
+      "input_per_1m": null,
+      "output_per_1m": null,
+      "cache_read_per_1m": null,
+      "cache_write_per_1m": null,
+      "last_verified": "2026-12-31T15:44:58Z"
+    },
+    {
+      "id": "m_antirefusal_deepseek-v4_1-flash-uncensored",
+      "provider_id": "p_antirefusal",
+      "model_id": "deepseek-v4.1-flash-uncensored",
+      "display_name": "DeepSeek V4.1 Flash 1214 Abliterated",
+      "modality": [
+        "chat"
+      ],
+      "context_window": null,
+      "is_free": false,
+      "free_kind": "byok_required",
+      "free_limit": "",
+      "free_verified_at": null,
+      "free_evidence_source": null,
+      "free_evidence_timestamp": null,
+      "catalog_source_url": null,
+      "catalog_checked_at": null,
+      "input_per_1m": null,
+      "output_per_1m": null,
+      "cache_read_per_1m": null,
+      "cache_write_per_1m": null,
+      "last_verified": "2026-12-31T15:45:09Z"
+    },
+    {
+      "id": "m_antirefusal_deepseek-v4_1-flash-1214",
+      "provider_id": "p_antirefusal",
+      "model_id": "deepseek-v4.1-flash-1214",
+      "display_name": "DeepSeek V4.1 Flash 1214",
+      "modality": [
+        "chat"
+      ],
+      "context_window": null,
+      "is_free": false,
+      "free_kind": "byok_required",
+      "free_limit": "",
+      "free_verified_at": null,
+      "free_evidence_source": null,
+      "free_evidence_timestamp": null,
+      "catalog_source_url": null,
+      "catalog_checked_at": null,
+      "input_per_1m": null,
+      "output_per_1m": null,
+      "cache_read_per_1m": null,
+      "cache_write_per_1m": null,
+      "last_verified": "2026-12-31T15:45:09Z"
+    },
+    {
+      "id": "m_antirefusal_qwen4-35b-uncensored",
+      "provider_id": "p_antirefusal",
+      "model_id": "qwen4-35b-uncensored",
+      "display_name": "Qwen4 35B Uncensored",
+      "modality": [
+        "chat"
+      ],
+      "context_window": null,
+      "is_free": false,
+      "free_kind": "byok_required",
+      "free_limit": "",
+      "free_verified_at": null,
+      "free_evidence_source": null,
+      "free_evidence_timestamp": null,
+      "catalog_source_url": null,
+      "catalog_checked_at": null,
+      "input_per_1m": null,
+      "output_per_1m": null,
+      "cache_read_per_1m": null,
+      "cache_write_per_1m": null,
+      "last_verified": "2026-12-31T15:45:09Z"
+    },
+    {
+      "id": "m_antirefusal_glm-5_3-flash-uncensored",
+      "provider_id": "p_antirefusal",
+      "model_id": "glm-5.3-flash-uncensored",
+      "display_name": "GLM 5.3 Flash Uncensored",
+      "modality": [
+        "chat"
+      ],
+      "context_window": null,
+      "is_free": false,
+      "free_kind": "byok_required",
+      "free_limit": "",
+      "free_verified_at": null,
+      "free_evidence_source": null,
+      "free_evidence_timestamp": null,
+      "catalog_source_url": null,
+      "catalog_checked_at": null,
+      "input_per_1m": null,
+      "output_per_1m": null,
+      "cache_read_per_1m": null,
+      "cache_write_per_1m": null,
+      "last_verified": "2026-12-31T15:45:09Z"
+    },
+    {
+      "id": "m_antirefusal_glm-5_4-uncensored",
+      "provider_id": "p_antirefusal",
+      "model_id": "glm-5.4-uncensored",
+      "display_name": "GLM 5.4 Uncensored",
+      "modality": [
+        "chat"
+      ],
+      "context_window": null,
+      "is_free": false,
+      "free_kind": "byok_required",
+      "free_limit": "",
+      "free_verified_at": null,
+      "free_evidence_source": null,
+      "free_evidence_timestamp": null,
+      "catalog_source_url": null,
+      "catalog_checked_at": null,
+      "input_per_1m": null,
+      "output_per_1m": null,
+      "cache_read_per_1m": null,
+      "cache_write_per_1m": null,
+      "last_verified": "2026-12-31T15:45:09Z"
+    },
+    {
+      "id": "m_antirefusal_kimi-k3_1-pro-uncensored",
+      "provider_id": "p_antirefusal",
+      "model_id": "kimi-k3.1-pro-uncensored",
+      "display_name": "Kimi K3.1 Pro Uncensored",
+      "modality": [
+        "chat"
+      ],
+      "context_window": null,
+      "is_free": false,
+      "free_kind": "byok_required",
+      "free_limit": "",
+      "free_verified_at": null,
+      "free_evidence_source": null,
+      "free_evidence_timestamp": null,
+      "catalog_source_url": null,
+      "catalog_checked_at": null,
+      "input_per_1m": null,
+      "output_per_1m": null,
+      "cache_read_per_1m": null,
+      "cache_write_per_1m": null,
+      "last_verified": "2026-12-31T15:45:09Z"
+    },
+    {
+      "id": "m_antirefusal_kimi-k3_1-pro",
+      "provider_id": "p_antirefusal",
+      "model_id": "kimi-k3.1-pro",
+      "display_name": "Kimi K3.1 Pro",
+      "modality": [
+        "chat"
+      ],
+      "context_window": null,
+      "is_free": false,
+      "free_kind": "byok_required",
+      "free_limit": "",
+      "free_verified_at": null,
+      "free_evidence_source": null,
+      "free_evidence_timestamp": null,
+      "catalog_source_url": null,
+      "catalog_checked_at": null,
+      "input_per_1m": null,
+      "output_per_1m": null,
+      "cache_read_per_1m": null,
+      "cache_write_per_1m": null,
+      "last_verified": "2026-12-31T15:45:09Z"
+    },
+    {
+      "id": "m_fireworks_accounts_fireworks_routers_kimi-k3p2-flash-us",
+      "provider_id": "p_fireworks",
+      "model_id": "accounts/fireworks/routers/kimi-k3p2-flash-us",
+      "display_name": "Kimi K3.2 Flash (US)",
+      "modality": [
+        "chat"
+      ],
+      "context_window": 1048573,
+      "is_free": false,
+      "free_kind": "byok_required",
+      "free_limit": "",
+      "free_verified_at": null,
+      "free_evidence_source": null,
+      "free_evidence_timestamp": null,
+      "catalog_source_url": null,
+      "catalog_checked_at": null,
+      "input_per_1m": 0.375,
+      "output_per_1m": 1.5,
+      "cache_read_per_1m": null,
+      "cache_write_per_1m": null,
+      "last_verified": "2026-12-31T15:45:13Z"
+    },
+    {
+      "id": "m_tokenrouter_kling-4_5-preview",
+      "provider_id": "p_tokenrouter",
+      "model_id": "kling-4.5-preview",
+      "display_name": "kling-4.5-preview",
+      "modality": [
+        "chat"
+      ],
+      "context_window": null,
+      "is_free": false,
+      "free_kind": "byok_required",
+      "free_limit": "",
+      "free_verified_at": null,
+      "free_evidence_source": null,
+      "free_evidence_timestamp": null,
+      "catalog_source_url": "https://www.tokenrouter.com/models",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
+      "input_per_1m": null,
+      "output_per_1m": null,
+      "cache_read_per_1m": null,
+      "cache_write_per_1m": null,
+      "last_verified": ""
+    },
+    {
+      "id": "m_tokenrouter_kling-4_0",
+      "provider_id": "p_tokenrouter",
+      "model_id": "kling-4.0",
+      "display_name": "kling-4.0",
+      "modality": [
+        "chat"
+      ],
+      "context_window": null,
+      "is_free": false,
+      "free_kind": "byok_required",
+      "free_limit": "",
+      "free_verified_at": null,
+      "free_evidence_source": null,
+      "free_evidence_timestamp": null,
+      "catalog_source_url": "https://www.tokenrouter.com/models",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
+      "input_per_1m": null,
+      "output_per_1m": null,
+      "cache_read_per_1m": null,
+      "cache_write_per_1m": null,
+      "last_verified": ""
+    },
+    {
+      "id": "m_tokenrouter_moonshotai_kimi-k3_2-flash",
+      "provider_id": "p_tokenrouter",
+      "model_id": "moonshotai/kimi-k3.2-flash",
+      "display_name": "moonshotai/kimi-k3.2-flash",
+      "modality": [
+        "chat"
+      ],
+      "context_window": null,
+      "is_free": false,
+      "free_kind": "byok_required",
+      "free_limit": "",
+      "free_verified_at": null,
+      "free_evidence_source": null,
+      "free_evidence_timestamp": null,
+      "catalog_source_url": "https://www.tokenrouter.com/models",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
+      "input_per_1m": null,
+      "output_per_1m": null,
+      "cache_read_per_1m": null,
+      "cache_write_per_1m": null,
+      "last_verified": ""
+    },
+    {
+      "id": "m_tokenrouter_happywan",
+      "provider_id": "p_tokenrouter",
+      "model_id": "happywan",
+      "display_name": "happywan",
+      "modality": [
+        "chat"
+      ],
+      "context_window": null,
+      "is_free": false,
+      "free_kind": "byok_required",
+      "free_limit": "",
+      "free_verified_at": null,
+      "free_evidence_source": null,
+      "free_evidence_timestamp": null,
+      "catalog_source_url": "https://www.tokenrouter.com/models",
+      "catalog_checked_at": "2026-12-31T15:45:15Z",
+      "input_per_1m": null,
+      "output_per_1m": null,
+      "cache_read_per_1m": null,
+      "cache_write_per_1m": null,
+      "last_verified": ""
     }
   ],
   "cheap_flagships": [
@@ -313642,21 +314010,21 @@
     },
     {
       "rank": 5,
-      "model_id": "meta/llama-3.2-3b-instruct",
-      "display_name": "Llama 3.2 3B Instruct",
-      "provider": "Poolside",
-      "input_per_1m": 0.02,
-      "output_per_1m": 0.02,
-      "context_window": 16000
-    },
-    {
-      "rank": 6,
       "model_id": "paddlepaddle/paddleocr-vl",
       "display_name": "PaddleOCR VL",
       "provider": "Novita",
       "input_per_1m": 0.02,
       "output_per_1m": 0.02,
       "context_window": 16384
+    },
+    {
+      "rank": 6,
+      "model_id": "meta/llama-3.2-3b-instruct",
+      "display_name": "Llama 3.2 3B Instruct",
+      "provider": "Poolside",
+      "input_per_1m": 0.02,
+      "output_per_1m": 0.02,
+      "context_window": 16000
     },
     {
       "rank": 7,
@@ -313705,18 +314073,18 @@
     },
     {
       "rank": 12,
-      "model_id": "mistralai/Mistral-Nemo-Instruct-2407",
+      "model_id": "mistralai/mistral-nemo",
       "display_name": "Mistral Nemo",
-      "provider": "DeepInfra",
+      "provider": "OpenRouter (free variants)",
       "input_per_1m": 0.029,
       "output_per_1m": 0.03,
       "context_window": 131072
     },
     {
       "rank": 13,
-      "model_id": "mistralai/mistral-nemo",
+      "model_id": "mistralai/Mistral-Nemo-Instruct-2407",
       "display_name": "Mistral Nemo",
-      "provider": "OpenRouter (free variants)",
+      "provider": "DeepInfra",
       "input_per_1m": 0.029,
       "output_per_1m": 0.03,
       "context_window": 131072
@@ -313759,18 +314127,18 @@
     },
     {
       "rank": 18,
-      "model_id": "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
+      "model_id": "meta-llama/llama-3.1-8b-instruct",
       "display_name": "Llama-3.1-8B-Instruct",
-      "provider": "DeepInfra",
+      "provider": "OpenRouter (free variants)",
       "input_per_1m": 0.02,
       "output_per_1m": 0.04,
       "context_window": 131072
     },
     {
       "rank": 19,
-      "model_id": "meta-llama/llama-3.1-8b-instruct",
+      "model_id": "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
       "display_name": "Llama-3.1-8B-Instruct",
-      "provider": "OpenRouter (free variants)",
+      "provider": "DeepInfra",
       "input_per_1m": 0.02,
       "output_per_1m": 0.04,
       "context_window": 131072
@@ -313939,15 +314307,6 @@
     },
     {
       "rank": 38,
-      "model_id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
-      "display_name": "Nemotron 3.5 Lightning 30B A3B",
-      "provider": "Hugging Face Inference Providers",
-      "input_per_1m": 0.025,
-      "output_per_1m": 0.1,
-      "context_window": 262144
-    },
-    {
-      "rank": 39,
       "model_id": "accounts/fireworks/routers/nemotron-lightning-3p5-30b-a3b-spot",
       "display_name": "Nemotron 3.5 Lightning 30B A3B Spot",
       "provider": "Fireworks AI",
@@ -313956,22 +314315,31 @@
       "context_window": 262144
     },
     {
+      "rank": 39,
+      "model_id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+      "display_name": "Nemotron 3.5 Lightning 30B A3B",
+      "provider": "Hugging Face Inference Providers",
+      "input_per_1m": 0.025,
+      "output_per_1m": 0.1,
+      "context_window": 262144
+    },
+    {
       "rank": 40,
+      "model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "display_name": "DeepSeek V4.1 Flash 1214",
+      "provider": "Hugging Face Inference Providers",
+      "input_per_1m": 0.03,
+      "output_per_1m": 0.1,
+      "context_window": 1048576
+    },
+    {
+      "rank": 41,
       "model_id": "mistral/mistral-nemo-12b-instruct",
       "display_name": "Mistral Nemo 12B Instruct",
       "provider": "Poolside",
       "input_per_1m": 0.038,
       "output_per_1m": 0.1,
       "context_window": 16000
-    },
-    {
-      "rank": 41,
-      "model_id": "google/gemma-3-4b-it",
-      "display_name": "Gemma 3 4B IT",
-      "provider": "DeepInfra",
-      "input_per_1m": 0.05,
-      "output_per_1m": 0.1,
-      "context_window": 131072
     },
     {
       "rank": 42,
@@ -313984,6 +314352,33 @@
     },
     {
       "rank": 43,
+      "model_id": "google/gemma-3-4b-it",
+      "display_name": "Gemma 3 4B IT",
+      "provider": "DeepInfra",
+      "input_per_1m": 0.05,
+      "output_per_1m": 0.1,
+      "context_window": 131072
+    },
+    {
+      "rank": 44,
+      "model_id": "google/gemma-4-31b-it",
+      "display_name": "Gemma 4 31B IT",
+      "provider": "OpenRouter (free variants)",
+      "input_per_1m": 0.059,
+      "output_per_1m": 0.098,
+      "context_window": 262144
+    },
+    {
+      "rank": 45,
+      "model_id": "google/gemma-4-31B-it",
+      "display_name": "Gemma 4 31B IT",
+      "provider": "Hugging Face Inference Providers",
+      "input_per_1m": 0.059,
+      "output_per_1m": 0.098,
+      "context_window": 262144
+    },
+    {
+      "rank": 46,
       "model_id": "@cf/ibm-granite/granite-4.0-h-micro",
       "display_name": "Granite 4.0 H Micro",
       "provider": "Cloudflare Workers AI",
@@ -313992,7 +314387,7 @@
       "context_window": 131000
     },
     {
-      "rank": 44,
+      "rank": 47,
       "model_id": "Qwen/Qwen4-35B-A3B",
       "display_name": "Qwen4 35B-A3B",
       "provider": "Hugging Face Inference Providers",
@@ -314001,25 +314396,7 @@
       "context_window": 1048576
     },
     {
-      "rank": 45,
-      "model_id": "qwen3.7-flash",
-      "display_name": "Qwen3.7 Flash",
-      "provider": "AIHubMix (free models)",
-      "input_per_1m": 0.0282,
-      "output_per_1m": 0.1128,
-      "context_window": 991000
-    },
-    {
-      "rank": 46,
-      "model_id": "google/gemma-4-26b-a4b-it:tee",
-      "display_name": "Gemma 4 26B A4B  (TEE)",
-      "provider": "OpenRouter (free variants)",
-      "input_per_1m": 0.032,
-      "output_per_1m": 0.117,
-      "context_window": 262144
-    },
-    {
-      "rank": 47,
+      "rank": 48,
       "model_id": "qwen3.7-flash",
       "display_name": "Qwen3.7 Flash",
       "provider": "Alibaba Bailian (Qwen)",
@@ -314028,7 +314405,7 @@
       "context_window": 1000000
     },
     {
-      "rank": 48,
+      "rank": 49,
       "model_id": "LiquidAI/LFM2-24B-A2B",
       "display_name": "LFM2-24B-A2B",
       "provider": "Together AI",
@@ -314037,22 +314414,13 @@
       "context_window": 32768
     },
     {
-      "rank": 49,
+      "rank": 50,
       "model_id": "infer/gpt-6-luna:low-cost",
       "display_name": "GPT-6 Luna (Low cost)",
       "provider": "Poolside",
       "input_per_1m": 0.03,
       "output_per_1m": 0.12,
       "context_window": 271999
-    },
-    {
-      "rank": 50,
-      "model_id": "ministral-8b-latest",
-      "display_name": "Ministral 8B (latest)",
-      "provider": "Mistral (La Plateforme)",
-      "input_per_1m": 0.1,
-      "output_per_1m": 0.1,
-      "context_window": 128000
     }
   ],
   "changelog": [
@@ -459495,6 +459863,291 @@
       "at": "2026-12-31T07:24:04Z",
       "kind": "verified",
       "text": "agent run finished in 161.9s"
+    },
+    {
+      "at": "2026-12-31T15:44:24Z",
+      "kind": "verified",
+      "text": "agent run started"
+    },
+    {
+      "at": "2026-12-31T15:44:24Z",
+      "kind": "verified",
+      "text": "zai: model list gated behind login/API key \u2014 set ZAI_API_KEY to verify"
+    },
+    {
+      "at": "2026-12-31T15:44:24Z",
+      "kind": "verified",
+      "text": "groq: model list gated behind login/API key \u2014 set GROQ_API_KEY to verify"
+    },
+    {
+      "at": "2026-12-31T15:44:24Z",
+      "kind": "verified",
+      "text": "google-ai-studio: model list gated behind login/API key \u2014 set GOOGLE_API_KEY to verify"
+    },
+    {
+      "at": "2026-12-31T15:44:25Z",
+      "kind": "verified",
+      "text": "cerebras: /v1/models unreachable this run (network/5xx)"
+    },
+    {
+      "at": "2026-12-31T15:44:25Z",
+      "kind": "verified",
+      "text": "mistral: model list gated behind login/API key \u2014 set MISTRAL_API_KEY to verify"
+    },
+    {
+      "at": "2026-12-31T15:44:25Z",
+      "kind": "verified",
+      "text": "cohere: model list gated behind login/API key \u2014 set COHERE_API_KEY to verify"
+    },
+    {
+      "at": "2026-12-31T15:44:25Z",
+      "kind": "verified",
+      "text": "together: model list gated behind login/API key \u2014 set TOGETHER_API_KEY to verify"
+    },
+    {
+      "at": "2026-12-31T15:44:25Z",
+      "kind": "verified",
+      "text": "fireworks: model list gated behind login/API key \u2014 set FIREWORKS_API_KEY to verify"
+    },
+    {
+      "at": "2026-12-31T15:44:26Z",
+      "kind": "verified",
+      "text": "github-models: /v1/models unreachable this run (network/5xx)"
+    },
+    {
+      "at": "2026-12-31T15:44:27Z",
+      "kind": "verified",
+      "text": "qwen-bailian: model list gated behind login/API key \u2014 set DASHSCOPE_API_KEY to verify"
+    },
+    {
+      "at": "2026-12-31T15:44:28Z",
+      "kind": "verified",
+      "text": "moonshot: model list gated behind login/API key \u2014 set MOONSHOT_API_KEY to verify"
+    },
+    {
+      "at": "2026-12-31T15:44:28Z",
+      "kind": "verified",
+      "text": "deepseek: model list gated behind login/API key \u2014 set DEEPSEEK_API_KEY to verify"
+    },
+    {
+      "at": "2026-12-31T15:44:29Z",
+      "kind": "verified",
+      "text": "siliconflow: model list gated behind login/API key \u2014 set SILICONFLOW_API_KEY to verify"
+    },
+    {
+      "at": "2026-12-31T15:44:29Z",
+      "kind": "verified",
+      "text": "zuki: /v1/models unreachable this run (network/5xx)"
+    },
+    {
+      "at": "2026-12-31T15:44:29Z",
+      "kind": "verified",
+      "text": "nagaai: /v1/models unreachable this run (network/5xx)"
+    },
+    {
+      "at": "2026-12-31T15:44:30Z",
+      "kind": "verified",
+      "text": "anannas: /v1/models unreachable this run (network/5xx)"
+    },
+    {
+      "at": "2026-12-31T15:44:30Z",
+      "kind": "verified",
+      "text": "nscale: /v1/models unreachable this run (network/5xx)"
+    },
+    {
+      "at": "2026-12-31T15:44:31Z",
+      "kind": "verified",
+      "text": "glhf: /v1/models unreachable this run (network/5xx)"
+    },
+    {
+      "at": "2026-12-31T15:44:32Z",
+      "kind": "verified",
+      "text": "bai: model list gated behind login/API key \u2014 set BAI_API_KEY to verify"
+    },
+    {
+      "at": "2026-12-31T15:44:32Z",
+      "kind": "verified",
+      "text": "targon: /v1/models unreachable this run (network/5xx)"
+    },
+    {
+      "at": "2026-12-31T15:44:37Z",
+      "kind": "verified",
+      "text": "hcap: model list gated behind login/API key \u2014 set a provider API key to verify"
+    },
+    {
+      "at": "2026-12-31T15:44:37Z",
+      "kind": "verified",
+      "text": "experiential-labs: model list gated behind login/API key \u2014 set EXPERIENTIAL_LABS_API_KEY to verify"
+    },
+    {
+      "at": "2026-12-31T15:44:37Z",
+      "kind": "verified",
+      "text": "inference: model list gated behind login/API key \u2014 set POOLSIDE_API_KEY to verify"
+    },
+    {
+      "at": "2026-12-31T15:44:38Z",
+      "kind": "verified",
+      "text": "tokenrouter: model list gated behind login/API key \u2014 set TOKENROUTER_API_KEY to verify"
+    },
+    {
+      "at": "2026-12-31T15:44:38Z",
+      "kind": "verified",
+      "text": "tabitoken: model list gated behind login/API key \u2014 set TABITOKEN_API_KEY to verify"
+    },
+    {
+      "at": "2026-12-31T15:44:41Z",
+      "kind": "verified",
+      "text": "hcnsec: model list gated behind login/API key \u2014 set HCNSEC_API_KEY to verify"
+    },
+    {
+      "at": "2026-12-31T15:44:42Z",
+      "kind": "verified",
+      "text": "agentrouter: /v1/models unreachable this run (network/5xx)"
+    },
+    {
+      "at": "2026-12-31T15:44:44Z",
+      "kind": "verified",
+      "text": "onomeo: /v1/models unreachable this run (network/5xx)"
+    },
+    {
+      "at": "2026-12-31T15:44:44Z",
+      "kind": "verified",
+      "text": "tokenharbor: model list gated behind login/API key \u2014 set a provider API key to verify"
+    },
+    {
+      "at": "2026-12-31T15:44:44Z",
+      "kind": "verified",
+      "text": "api-7: model list gated behind login/API key \u2014 set MINIMAX_API_KEY to verify"
+    },
+    {
+      "at": "2026-12-31T15:44:46Z",
+      "kind": "verified",
+      "text": "inference-3: model list gated behind login/API key \u2014 set BASETEN_API_KEY to verify"
+    },
+    {
+      "at": "2026-12-31T15:44:46Z",
+      "kind": "verified",
+      "text": "zro: model list gated behind login/API key \u2014 set a provider API key to verify"
+    },
+    {
+      "at": "2026-12-31T15:44:52Z",
+      "kind": "verified",
+      "text": "moonmath: model list gated behind login/API key \u2014 set a provider API key to verify"
+    },
+    {
+      "at": "2026-12-31T15:44:54Z",
+      "kind": "verified",
+      "text": "inferaft: model list gated behind login/API key \u2014 set a provider API key to verify"
+    },
+    {
+      "at": "2026-12-31T15:44:55Z",
+      "kind": "verified",
+      "text": "hiapi: model list gated behind login/API key \u2014 set a provider API key to verify"
+    },
+    {
+      "at": "2026-12-31T15:45:01Z",
+      "kind": "verified",
+      "text": "api-8: model list gated behind login/API key \u2014 set META_MODEL_API_KEY to verify"
+    },
+    {
+      "at": "2026-12-31T15:45:01Z",
+      "kind": "verified",
+      "text": "gateway: model list gated behind login/API key \u2014 set RESPAN_API_KEY to verify"
+    },
+    {
+      "at": "2026-12-31T15:45:03Z",
+      "kind": "verified",
+      "text": "maas: model list gated behind login/API key \u2014 set a provider API key to verify"
+    },
+    {
+      "at": "2026-12-31T15:45:03Z",
+      "kind": "verified",
+      "text": "oaklm: model list gated behind login/API key \u2014 set a provider API key to verify"
+    },
+    {
+      "at": "2026-12-31T15:45:04Z",
+      "kind": "verified",
+      "text": "std: model list gated behind login/API key \u2014 set a provider API key to verify"
+    },
+    {
+      "at": "2026-12-31T15:45:04Z",
+      "kind": "verified",
+      "text": "arka: model list gated behind login/API key \u2014 set a provider API key to verify"
+    },
+    {
+      "at": "2026-12-31T15:45:08Z",
+      "kind": "verified",
+      "text": "getheli: /v1/models unreachable this run (network/5xx)"
+    },
+    {
+      "at": "2026-12-31T15:45:09Z",
+      "kind": "verified",
+      "text": "per-provider /v1/models: merged 11 new models"
+    },
+    {
+      "at": "2026-12-31T15:45:09Z",
+      "kind": "verified",
+      "text": "openrouter :free: added 0 models"
+    },
+    {
+      "at": "2026-12-31T15:45:09Z",
+      "kind": "verified",
+      "text": "huggingface free: added 0 models"
+    },
+    {
+      "at": "2026-12-31T15:45:10Z",
+      "kind": "verified",
+      "text": "b.ai: added 0 models"
+    },
+    {
+      "at": "2026-12-31T15:45:11Z",
+      "kind": "verified",
+      "text": "xkiro: 46 free (source-declared), 102 paid/premium listed"
+    },
+    {
+      "at": "2026-12-31T15:45:13Z",
+      "kind": "pricing",
+      "text": "models.dev: backfilled 2062 models, promoted 0 to free, repaired 0 false free flags, leaderboard has 25 entries"
+    },
+    {
+      "at": "2026-12-31T15:45:13Z",
+      "kind": "verified",
+      "text": "openrouter-providers candidates for review: Particle AI (openrouter upstream, 1 free models); PrimeIntellect (openrouter upstream, 1 free models); Perplexity (openrouter upstream, 2 free models); Inworld (openrouter upstream, 3 free models); Decart (openrouter upstream, 1 free models); ScaleDown (openrouter upstream, 1 free models)\u2026"
+    },
+    {
+      "at": "2026-12-31T15:45:14Z",
+      "kind": "added",
+      "text": "models.dev seeding: added 1 catalog rows for gated/unreachable providers"
+    },
+    {
+      "at": "2026-12-31T15:45:15Z",
+      "kind": "verified",
+      "text": "public catalog tabitoken: refresh failed (HTTPStatusError)"
+    },
+    {
+      "at": "2026-12-31T15:46:56Z",
+      "kind": "added",
+      "text": "community-list promotion: 0 new providers"
+    },
+    {
+      "at": "2026-12-31T15:46:56Z",
+      "kind": "verifier",
+      "text": "orchestrator disabled: no LLM key configured (add a provider in Settings \u2192 Intelligence, or set OPENAI_API_KEY / ANTHROPIC_API_KEY)"
+    },
+    {
+      "at": "2026-12-31T15:46:56Z",
+      "kind": "verifier",
+      "text": "verifier disabled: no LLM key configured (add a provider in Settings \u2192 Intelligence, or set OPENAI_API_KEY / ANTHROPIC_API_KEY on the server)"
+    },
+    {
+      "at": "2026-12-31T15:46:56Z",
+      "kind": "verifier",
+      "text": "verifier: 0 verdicts (0 expired, 0 rebranded)"
+    },
+    {
+      "at": "2026-12-31T15:46:56Z",
+      "kind": "verified",
+      "text": "agent run finished in 152.5s"
     }
   ],
   "credit_providers": [
